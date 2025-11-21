@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turbo Vision Web</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+    <style>
+      /* Custom Scrollbar for Webkit */
+      ::-webkit-scrollbar {
+        width: 16px;
+        background: #a8a8a8;
+        border-left: 1px solid #555;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #a8a8a8;
+        border: 2px solid #dfdfdf;
+        border-right-color: #555;
+        border-bottom-color: #555;
+        box-shadow: inset 1px 1px 0 #fff;
+      }
+      ::-webkit-scrollbar-button {
+        background: #a8a8a8;
+        height: 16px;
+        border: 1px solid #555;
+        box-shadow: inset 1px 1px 0 #fff;
+      }
+      /* Retro Pattern Background */
+      .tui-pattern {
+        background-color: #0000aa;
+        background-image: radial-gradient(#5555ff 15%, transparent 16%), radial-gradient(#5555ff 15%, transparent 16%);
+        background-size: 4px 4px;
+        background-position: 0 0, 2px 2px;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              mono: ['"Fira Code"', '"Courier New"', 'monospace'],
+              retro: ['"VT323"', 'monospace'],
+            },
+            colors: {
+              tui: {
+                blue: '#0000AA',
+                green: '#55FF55',
+                cyan: '#55FFFF',
+                red: '#FF5555',
+                magenta: '#FF55FF',
+                yellow: '#FFFF55',
+                white: '#FFFFFF',
+                gray: '#AAAAAA',
+                dark: '#000000',
+                bg: '#A8A8A8',
+                shadow: 'rgba(0,0,0,0.6)'
+              }
+            },
+            boxShadow: {
+              'retro': '10px 10px 0px 0px rgba(0,0,0,0.5)',
+              'retro-sm': '4px 4px 0px 0px rgba(0,0,0,0.5)',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-black overflow-hidden h-screen w-screen select-none">
+    <div id="root"></div>
+  </body>
+</html>
